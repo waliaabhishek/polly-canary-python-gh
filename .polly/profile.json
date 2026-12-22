@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "packs": ["python"],
+  "ticketSource": { "kind": "repo" },
+  "checks": { "test": { "use": "python:test" } },
+  "mandatory": ["test"]
+}

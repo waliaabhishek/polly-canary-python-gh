@@ -1,0 +1,19 @@
+"""Small text utilities. Polly v2 canary: tickets against this package exercise the delivery path end to end."""
+
+
+def word_count(text: str) -> int:
+    """Count the words in text, where a word is a run of non-whitespace characters."""
+    return len(text.split())
+
+
+def reverse_words(text: str) -> str:
+    """Return text with its words in reverse order, separated by single spaces."""
+    return " ".join(reversed(text.split()))
+
+
+def capitalize_words(text: str) -> str:
+    """Uppercase initial letters and join words with single spaces."""
+    return " ".join(
+        word[0].upper() + word[1:] if word[0].isalpha() else word
+        for word in text.split()
+    )
