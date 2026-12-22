@@ -21,3 +21,10 @@ reverse_words("one  two three")  # "three two one"
 ```python
 capitalize_words("1st  place for iOS")  # "1st Place For IOS"
 ```
+
+`longest_word` splits text on whitespace and returns the longest word with its original spelling and case.
+Punctuation counts toward the length. If words tie, it returns the first one. If there are no words, it returns `""`.
+
+```python
+longest_word("red fox")  # "red"
+```

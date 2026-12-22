@@ -17,3 +17,12 @@ def capitalize_words(text: str) -> str:
         word[0].upper() + word[1:] if word[0].isalpha() else word
         for word in text.split()
     )
+
+
+def longest_word(text: str) -> str:
+    """Return the first longest word, or an empty string if there are no words."""
+    longest = ""
+    for word in text.split():
+        if len(word) > len(longest):
+            longest = word
+    return longest

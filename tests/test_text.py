@@ -1,4 +1,4 @@
-from polly_canary import capitalize_words, reverse_words, word_count
+from polly_canary import capitalize_words, longest_word, reverse_words, word_count
 
 
 def test_counts_words():
@@ -18,3 +18,12 @@ def test_capitalizes_words():
     assert capitalize_words("1st place") == "1st Place"
     assert capitalize_words("ⅳ place") == "ⅳ Place"
     assert capitalize_words("  hELLo\twOrLd\na-b  ") == "HELLo WOrLd A-b"
+
+
+def test_longest_word():
+    assert longest_word("a quick fox") == "quick"
+    assert longest_word("  a\tMiXeD\nfox  ") == "MiXeD"
+    assert longest_word("four cat!!") == "cat!!"
+    assert longest_word("") == ""
+    assert longest_word(" \t\n ") == ""
+    assert longest_word("red fox") == "red"
