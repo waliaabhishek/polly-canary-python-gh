@@ -34,3 +34,8 @@ def unique_words(text: str) -> list[str]:
     for word in text.split():
         first_by_key.setdefault(word.casefold(), word)
     return list(first_by_key.values())
+
+
+def unique_word_count(text: str) -> int:
+    """Count the distinct words in text."""
+    return len(unique_words(text))

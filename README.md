@@ -36,3 +36,9 @@ The list keeps the order and spelling of the first occurrence of each word.
 ```python
 unique_words("The cat the dog")  # ["The", "cat", "dog"]
 ```
+
+`unique_word_count` counts the words returned by `unique_words`. If there are no words, it returns `0`.
+
+```python
+unique_word_count("The cat the dog")  # 3
+```
