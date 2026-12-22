@@ -1,4 +1,10 @@
-from polly_canary import capitalize_words, longest_word, reverse_words, word_count
+from polly_canary import (
+    capitalize_words,
+    longest_word,
+    reverse_words,
+    unique_words,
+    word_count,
+)
 
 
 def test_counts_words():
@@ -27,3 +33,11 @@ def test_longest_word():
     assert longest_word("") == ""
     assert longest_word(" \t\n ") == ""
     assert longest_word("red fox") == "red"
+
+
+def test_unique_words():
+    assert unique_words("The cat the dog") == ["The", "cat", "dog"]
+    assert unique_words("  Zoo\tcat,\nZOO  cat CAT, cat  ") == ["Zoo", "cat,", "cat"]
+    assert unique_words("Straße STRASSE straße") == ["Straße"]
+    assert unique_words("") == []
+    assert unique_words(" \t\n ") == []

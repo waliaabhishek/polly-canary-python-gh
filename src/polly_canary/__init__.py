@@ -26,3 +26,11 @@ def longest_word(text: str) -> str:
         if len(word) > len(longest):
             longest = word
     return longest
+
+
+def unique_words(text: str) -> list[str]:
+    """Return distinct words in first-seen order with their original spelling."""
+    first_by_key: dict[str, str] = {}
+    for word in text.split():
+        first_by_key.setdefault(word.casefold(), word)
+    return list(first_by_key.values())

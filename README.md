@@ -28,3 +28,11 @@ Punctuation counts toward the length. If words tie, it returns the first one. If
 ```python
 longest_word("red fox")  # "red"
 ```
+
+`unique_words` splits text on whitespace and returns each distinct word once.
+Punctuation stays part of the word. Words match if their `str.casefold()` results are equal.
+The list keeps the order and spelling of the first occurrence of each word.
+
+```python
+unique_words("The cat the dog")  # ["The", "cat", "dog"]
+```
